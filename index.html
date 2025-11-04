@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pawfinder</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="icon" href="assets/img/pawfinder-logo.png" type="image/png">
+</head>
+<body>
+  <div id="header-placeholder"></div>
+
+  <main>
+    <section class="hero">
+    <div class="hero-overlay">
+
+      <!-- Search Bar -->
+      <form class="hero-search">
+        <input type="text" placeholder="Search for a companion…" class="search-input">
+        <div class="divider"></div>
+        <input type="text" placeholder="City or Zip Code" class="location-input">
+        <button type="submit">Search</button>
+      </form>
+      
+      <!-- Headline & Subtext -->
+      <div class="hero-text">
+        <h2>Where every paw finds a place</h2>
+        <p>Start your journey with a friend who’s waiting just for you.</p>
+      </div>
+    </div>
+    
+    <!-- Category Boxes -->
+    <div class="hero-categories">
+      <div class="category-box">
+        <img src="assets/img/dog-svgrepo-com.svg" alt="Canines">
+        <p>Canines</p>
+      </div>
+      <div class="category-box">
+        <img src="assets/img/cat-svgrepo-com.svg" alt="Felines">
+        <p>Felines</p>
+      </div>
+      <div class="category-box">
+        <img src="assets/img/bird-svgrepo-com.svg" alt="Avians">
+        <p>Avians</p>
+      </div>
+      <div class="category-box">
+        <img src="assets/img/paw-svgrepo-com.svg" alt="Others">
+        <p>Others</p>
+      </div>
+    </div>
+    </section>
+
+    <!-- Nearby Pets -->
+    <section class="nearby-pets">
+      <h2 class="section-title">Paws Available for Adoption Nearby →</h2>
+      
+      <div class="pet-grid">
+        <!-- Pet Cards -->
+        <div class="pet-card">
+          <button class="heart-btn" aria-label="Save Luna">
+            <img src="assets/img/heart-angle-svgrepo-com.svg" alt="Heart icon">
+          </button>
+          <img src="assets/img/luna-the-cat.png" alt="Luna the Cat">
+          <p class="pet-name">Luna</p>
+        </div>
+
+        <div class="pet-card">
+          <button class="heart-btn" aria-label="Save Milo">
+            <img src="assets/img/heart-angle-svgrepo-com.svg" alt="Heart icon">
+          </button>
+          <img src="assets/img/milo-the-dog.png" alt="Milo the dog">
+          <p class="pet-name">Milo</p>
+        </div>
+        
+        <div class="pet-card">
+          <button class="heart-btn" aria-label="Save Kiwi">
+            <img src="assets/img/heart-angle-svgrepo-com.svg" alt="Heart icon">
+          </button>
+          <img src="assets/img/kiwi-the-bird.png" alt="Kiwi the Bird">
+          <p class="pet-name">Kiwi</p>
+        </div>
+        
+        <div class="pet-card">
+          <button class="heart-btn" aria-label="Save Oreo">
+            <img src="assets/img/heart-angle-svgrepo-com.svg" alt="Heart icon">
+          </button>
+          <img src="assets/img/oreo-the-cat.png" alt="Oreo the Cat">
+          <p class="pet-name">Oreo</p>
+        </div>
+        
+        <!-- More Pets Card -->
+        <div class="pet-card more-pets">
+          <img src="assets/img/paw-2-svgrepo-com.svg" alt="More pets" class="paw-icon">
+          <p class="more-count">27 more pets available on Pawfinder</p>
+          <a href="#adopt" class="meet-link">Meet Them</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pet Info -->
+    <section class="info-cards">
+      <div class="info-grid">
+        <!-- Card 1 -->
+        <div class="info-card">
+          <img src="assets/img/checklist-minimalistic-svgrepo-com.svg" alt="Adoption checklist illustration">
+          <h2>Adoption Checklist for New Fur Parents</h2>
+          <p>Everything you need to prepare your home, heart, and routine for your new furry companion — from essentials to emotional readiness.</p>
+          <button class="btn-pill">Learn More</button>
+        </div>
+        
+        <!-- Card 2 -->
+        <div class="info-card">
+          <img src="assets/img/paw-svgrepo-com.svg" alt="Pet age comparison chart">
+          <h2>How Old is Your Pet in Human Years?</h2>
+          <p>Decode your pet’s age with our easy guide — because a 2-year-old cat isn’t just a toddler in disguise.</p>
+          <button class="btn-pill">Learn More</button>
+        </div>
+        
+        <!-- Card 3 -->
+        <div class="info-card">
+          <img src="assets/img/faq-svgrepo-com.svg" alt="Pet adoption FAQs">
+          <h2>Pet Adoption FAQs</h2>
+          <p>Got questions? We’ve got answers — from fees and timelines to what to expect on your first day together.</p>
+          <button class="btn-pill">Learn More</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Nearby Pets -->
+    <section class="nearby-pets nearby-pets-wrapper">
+      <h2 class="section-title">Paws Available for Adoption Nearby →</h2>
+      
+      <div class="pet-grid">
+        <!-- Pet Cards -->
+        <div class="pet-card">
+          <button class="heart-btn" aria-label="Save Luna">
+            <img src="assets/img/heart-angle-svgrepo-com.svg" alt="Heart icon">
+          </button>
+          <img src="assets/img/luna-the-cat.png" alt="Luna the Cat">
+          <p class="pet-name">Luna</p>
+        </div>
+
+        <div class="pet-card">
+          <button class="heart-btn" aria-label="Save Milo">
+            <img src="assets/img/heart-angle-svgrepo-com.svg" alt="Heart icon">
+          </button>
+          <img src="assets/img/milo-the-dog.png" alt="Milo the dog">
+          <p class="pet-name">Milo</p>
+        </div>
+        
+        <div class="pet-card">
+          <button class="heart-btn" aria-label="Save Kiwi">
+            <img src="assets/img/heart-angle-svgrepo-com.svg" alt="Heart icon">
+          </button>
+          <img src="assets/img/kiwi-the-bird.png" alt="Kiwi the Bird">
+          <p class="pet-name">Kiwi</p>
+        </div>
+        
+        <div class="pet-card">
+          <button class="heart-btn" aria-label="Save Oreo">
+            <img src="assets/img/heart-angle-svgrepo-com.svg" alt="Heart icon">
+          </button>
+          <img src="assets/img/oreo-the-cat.png" alt="Oreo the Cat">
+          <p class="pet-name">Oreo</p>
+        </div>
+        
+        <!-- More Pets Card -->
+        <div class="pet-card more-pets">
+          <img src="assets/img/paw-2-svgrepo-com.svg" alt="More pets" class="paw-icon">
+          <p class="more-count">27 more pets available on Pawfinder</p>
+          <a href="#adopt" class="meet-link">Meet Them</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pet Article -->
+    <section class="care-articles">
+      <div class="care-row">
+        <!-- Dog Article -->
+        <div class="care-card">
+          <img src="assets/img/your-guide-to-a-happy-pup.png" alt="Dog care article">
+          <h3>Dog Adoption Article</h3>
+          <p>Learn how to prepare your home, build trust, and support your dog’s emotional and physical needs from day one.</p>
+          <button class="btn-pill">Read More</button>
+        </div>
+        
+        <!-- Cat Article -->
+        <div class="care-card">
+          <img src="assets/img/your-guide-to-a-happy-cat.png" alt="Cat care article">
+          <h3>Cat Adoption Article</h3>
+          <p>From litter box setup to bonding rituals, discover how to create a cozy, safe space for your new feline friend.</p>
+          <button class="btn-pill">Read More</button>
+        </div>
+        
+        <!-- Bird Article -->
+        <div class="care-card">
+          <img src="assets/img/your-guide-to-a-happy-bird.png" alt="Bird care article">
+          <h3>Bird Adoption Article</h3>
+          <p>Explore how to care for feathered companions — from cage setup and diet to social interaction.</p>
+          <button class="btn-pill">Read More</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  
+  <div id="footer-placeholder"></div>
+  <script src="js/script.js"></script>
+</body>
+</html>
